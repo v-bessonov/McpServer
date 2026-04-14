@@ -1,0 +1,41 @@
+@McpServer_HostAddress = http://localhost:5263
+
+###
+POST {{McpServer_HostAddress}}/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/list"
+}
+
+###
+POST {{McpServer_HostAddress}}/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "get_time",
+    "arguments": {}
+  }
+}
+
+###
+POST {{McpServer_HostAddress}}/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "get_docs",
+    "arguments": {
+      "searchString" : "Tensor"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+﻿Tensor algebra is a powerful extension of linear algebra that allows us to describe complex physical
+and mathematical relationships that remain consistent regardless of the coordinate system we use.
+It’s the language of general relativity, fluid dynamics, and machine learning.
